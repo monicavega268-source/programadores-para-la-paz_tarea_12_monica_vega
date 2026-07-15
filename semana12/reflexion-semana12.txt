@@ -1,0 +1,10 @@
+REFLEXIÓN SEMANA 12
+
+Durante el curso aprendí que la tecnología puede ayudar a fortalecer la participación ciudadana y la organización comunitaria.
+Comprendí que las plataformas digitales permiten crear espacios donde las personas pueden expresar sus necesidades y apoyar causas.
+Aprendí la importancia de organizar la información mediante bases de datos y proteger los datos personales de los usuarios.
+También conocí cómo la automatización facilita procesos como las notificaciones y la generación de documentos.
+Entendí que herramientas como n8n, Telegram y las APIs permiten conectar diferentes sistemas para mejorar la comunicación.
+Aprendí que una solución tecnológica debe ser sencilla, segura y fácil de usar para la comunidad.
+El curso me enseñó que la tecnología puede generar cambios positivos cuando se desarrolla con responsabilidad social.
+Finalmente, comprendí que crear herramientas digitales requiere combinar conocimientos técnicos con las necesidades reales de las personas.

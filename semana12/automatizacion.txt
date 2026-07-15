@@ -1,0 +1,11 @@
+
+AUTOMATIZACIÓN CON n8n O TELEGRAM
+
+Evento que activa la automatización:
+Cuando un ciudadano registra una nueva causa en la plataforma.
+
+Mensaje que se envía:
+"Se ha creado una nueva causa en la plataforma. Ya puedes consultar la información y brindar tu apoyo."
+
+Información que no debe enviarse por seguridad:
+No se deben enviar datos personales o información sensible como cédulas, números de teléfono, direcciones, correos electrónicos, comentarios privados o cualquier dato que pueda identificar o afectar la privacidad de los usuarios.

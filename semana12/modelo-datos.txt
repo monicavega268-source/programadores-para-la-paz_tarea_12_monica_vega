@@ -1,0 +1,24 @@
+MODELO BÁSICO DE DATOS
+
+Entidad: Causa
+
+Campos:
+- id: Identificador único de la causa.
+- titulo: Nombre o título de la causa creada.
+- descripcion: Información que explica el motivo de la petición.
+- fecha: Fecha en la que se registra la causa.
+
+Descripción:
+La entidad Causa sirve para almacenar la información principal de las peticiones creadas por los ciudadanos.
+
+
+Entidad: Apoyo
+
+Campos:
+- id: Identificador único del apoyo registrado.
+- causa_id: Identificador de la causa a la que pertenece el apoyo.
+- nombre: Nombre de la persona que apoya la causa.
+- fecha: Fecha en la que se registra el apoyo.
+
+Descripción:
+La entidad Apoyo sirve para guardar los registros de las personas que respaldan una causa y permite conocer la cantidad de apoyos recibidos.
